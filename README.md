@@ -15,4 +15,6 @@ Tested in Chromium 156 on Windows. An earlier copy, before a small change to the
 
 ## Licences and credits
 
+Built on the work of the [UOR Foundation](https://github.com/UOR-Foundation), which publishes [LexLean](https://github.com/UOR-Foundation/lexlean) and Prism.
+
 MIT or Apache-2.0. The page styles use tokens from [hologram-brand-kit](https://github.com/Hologram-Technologies/hologram-brand-kit) (MPL-2.0) and component anatomy after shadcn/ui (MIT).
