@@ -2,10 +2,19 @@
 
 Draw a digit and the page reads it. One file, no server, no network requests after it opens.
 
-- The reader is written in LexLean and uses whole numbers only.
-- Its network reads 99.42% of the 10,000 MNIST test images (58 wrong), measured once.
-- Lean's kernel proved 17 theorems about the model. Accuracy is measured, not proved.
-- The starter and the drawing page are handwritten JavaScript.
+## Key stats
+
+| | |
+|---|---|
+| Accuracy | 99.42% of the 10,000 MNIST test images (58 wrong), measured once from raw pixels |
+| Network | 11,720 weights of 4 bits, in a 6,422-byte file |
+| Arithmetic | whole numbers only |
+| Whole app | one file of about 165 KB, no server, no further requests |
+| Speed | about 15 ms a digit in WebAssembly, on one Windows PC |
+| Proofs | Lean's kernel proved 17 theorems about the model |
+
+- The reader is written in LexLean. The starter and the drawing page are handwritten JavaScript.
+- Accuracy and speed are measured, not proved.
 
 ## The name in the link
 
